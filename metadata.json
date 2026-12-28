@@ -1,0 +1,6 @@
+{
+  "name": "SmartRoom",
+  "description": "AI-powered roommate compatibility, Lifestyle DNA profiling, conflict-risk prediction, and property matching platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
